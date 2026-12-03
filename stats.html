@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аналітика — ДОБРО ПОРУЧ — КИЇВ</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="brand">
+        <div class="brand-logo">💙💛</div>
+        <div>
+            <h1>ДОБРО ПОРУЧ — КИЇВ</h1>
+            <p>Допомога. Інформація. Підтримка.</p>
+        </div>
+    </div>
+    <a href="directory.html" class="login-button">👤 Вхід <span>⌄</span></a>
+</header>
+
+<div class="workspace">
+    <aside class="sidebar">
+        <nav class="side-menu">
+            <a href="index.html">⌂ <span>Головна</span></a>
+            <a href="index.html#map-section">📍 <span>Карта</span></a>
+            <a href="requests.html">▤ <span>Заявки</span></a>
+            <a href="news.html">📢 <span>Новини</span></a>
+            <a href="directory.html">▣ <span>Довідник</span></a>
+            <a href="stats.html" class="active">▥ <span>Статистика</span></a>
+            <a href="about.html">♡ <span>Про проєкт</span></a>
+            <a href="contacts.html">☎ <span>Контакти</span></a>
+        </nav>
+    </aside>
+
+    <main class="main-content analytics-page">
+
+        <section class="analytics-heading">
+            <div>
+                <h2>📊 Аналітика звернень</h2>
+                <p>Реальні показники роботи сервісу допомоги</p>
+            </div>
+            <div id="analytics-period-label">Завантаження...</div>
+        </section>
+
+        <section class="analytics-periods">
+            <button class="period-button" data-period="today">Сьогодні</button>
+            <button class="period-button active" data-period="week">Тиждень</button>
+            <button class="period-button" data-period="month">Місяць</button>
+            <button class="period-button" data-period="all">Увесь час</button>
+        </section>
+
+        <section class="analytics-cards">
+            <article class="analytics-card">
+                <span>📨</span>
+                <strong id="a-total">—</strong>
+                <p>Усього звернень</p>
+            </article>
+            <article class="analytics-card">
+                <span>🆕</span>
+                <strong id="a-new">—</strong>
+                <p>Нові звернення</p>
+            </article>
+            <article class="analytics-card">
+                <span>💙</span>
+                <strong id="a-done">—</strong>
+                <p>Допомогу надано</p>
+            </article>
+            <article class="analytics-card">
+                <span>🚨</span>
+                <strong id="a-critical">—</strong>
+                <p>Критичні звернення</p>
+            </article>
+        </section>
+
+        <section class="analytics-panels">
+            <article class="analytics-panel">
+                <h3>Категорії допомоги</h3>
+                <div id="category-chart" class="analytics-bars"></div>
+            </article>
+
+            <article class="analytics-panel">
+                <h3>Рівень терміновості</h3>
+                <div id="urgency-chart" class="analytics-bars"></div>
+            </article>
+        </section>
+
+        <section class="analytics-panel analytics-daily-panel">
+            <h3>📈 Надходження звернень за днями</h3>
+            <div id="daily-chart" class="daily-chart"></div>
+        </section>
+
+        <section class="analytics-panel">
+            <h3>Історія обробки звернень</h3>
+            <div id="events-chart" class="analytics-bars"></div>
+        </section>
+
+        <p id="analytics-status" class="analytics-status">
+            Завантаження аналітичних даних...
+        </p>
+
+        <footer class="page-footer">
+            ДОБРО ПОРУЧ — КИЇВ · Разом ми сильніші!
+        </footer>
+    </main>
+</div>
+
+<script src="js/analytics.js"></script>
+</body>
+</html>

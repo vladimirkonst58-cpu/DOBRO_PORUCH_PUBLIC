@@ -1,21 +1,48 @@
+let newsLoading = false;
+const NEWS_REFRESH_MS = 10 * 60 * 1000;
+
+function renderStatusMessage(container, text) {
+    const heading = container.querySelector(".section-heading");
+    container.innerHTML = "";
+    if (heading) container.appendChild(heading);
+
+    const statusEl = document.createElement("p");
+    statusEl.className = "news-empty-status";
+    statusEl.textContent = text;
+    container.appendChild(statusEl);
+}
+
 async function loadNews() {
     const newsContainer = document.querySelector(".news-card");
+    if (!newsContainer || newsLoading) return;
 
-    if (!newsContainer) return;
+    newsLoading = true;
 
     try {
-        const response = await fetch("data/news.json");
+        const response = await fetch(`data/news.json?t=${Date.now()}`, {
+            cache: "no-store"
+        });
 
         if (!response.ok) {
             throw new Error(`Ошибка загрузки новостей: ${response.status}`);
         }
 
         const news = await response.json();
+        if (!Array.isArray(news)) {
+            throw new Error("Некорректный формат news.json");
+        }
 
         news.sort((a, b) => new Date(b.date) - new Date(a.date));
 
-        const heading = newsContainer.querySelector(".section-heading");
+        if (news.length === 0) {
+            renderStatusMessage(
+                newsContainer,
+                "За останні 24 години нових повідомлень щодо допомоги чи комунальних сервісів не надходило. Офіційний канал: t.me/KyivCityOfficial"
+            );
+            return;
+        }
 
+        const heading = newsContainer.querySelector(".section-heading");
         newsContainer.innerHTML = "";
         if (heading) newsContainer.appendChild(heading);
 
@@ -56,10 +83,18 @@ async function loadNews() {
             article.append(picture, text);
             newsContainer.appendChild(article);
         });
-
     } catch (error) {
         console.error("Не вдалося завантажити новини:", error);
+        renderStatusMessage(
+            newsContainer,
+            "Не вдалося оновити стрічку новин. Спробуємо автоматично за кілька хвилин."
+        );
+    } finally {
+        newsLoading = false;
     }
 }
 
-document.addEventListener("DOMContentLoaded", loadNews);
+document.addEventListener("DOMContentLoaded", () => {
+    loadNews();
+    setInterval(loadNews, NEWS_REFRESH_MS);
+});

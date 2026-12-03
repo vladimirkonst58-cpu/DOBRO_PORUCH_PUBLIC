@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Довідник — ДОБРО ПОРУЧ — КИЇВ</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="brand">
+        <div class="brand-logo">💙💛</div>
+        <div>
+            <h1>ДОБРО ПОРУЧ — КИЇВ</h1>
+            <p>Допомога. Інформація. Підтримка.</p>
+        </div>
+    </div>
+    <a href="#" class="login-button">👤 Вхід <span>⌄</span></a>
+</header>
+
+<div class="workspace">
+    <aside class="sidebar">
+        <nav class="side-menu">
+            <a href="index.html">⌂ <span>Головна</span></a>
+            <a href="index.html#map-section">📍 <span>Карта</span></a>
+            <a href="requests.html">▤ <span>Заявки</span></a>
+            <a href="news.html">📢 <span>Новини</span></a>
+            <a href="directory.html" class="active">▣ <span>Довідник</span></a>
+            <a href="stats.html">▥ <span>Статистика</span></a>
+            <a href="about.html">♡ <span>Про проєкт</span></a>
+            <a href="contacts.html">☎ <span>Контакти</span></a>
+        </nav>
+    </aside>
+
+    <main class="main-content directory-page">
+
+        <section class="directory-hero">
+            <span>📚</span>
+            <h2>Довідник допомоги</h2>
+            <p>
+                Корисні адреси, установи та місця підтримки.
+                Знаходьте необхідну інформацію поруч.
+            </p>
+        </section>
+
+        <section class="directory-controls">
+            <div class="directory-field">
+                <label for="directory-search">Пошук</label>
+                <input id="directory-search" type="search"
+                       placeholder="Назва, адреса або телефон...">
+            </div>
+
+            <div class="directory-field">
+                <label for="directory-category">Категорія</label>
+                <select id="directory-category">
+                    <option value="all">Усі категорії</option>
+                    <option value="pharmacies">Аптеки</option>
+                    <option value="water">Питна вода</option>
+                    <option value="heating">Пункти обігріву</option>
+                    <option value="help">Допомога</option>
+                </select>
+            </div>
+
+            <div class="directory-field">
+                <label for="directory-district">Район Києва</label>
+                <select id="directory-district">
+                    <option value="all">Усі райони</option>
+                </select>
+            </div>
+        </section>
+
+        <div class="directory-summary">
+            <span id="directory-count">Завантаження довідника...</span>
+            <span id="directory-region">Територія: весь Київ</span>
+        </div>
+
+        <div id="directory-notice" class="directory-notice" hidden></div>
+
+        <section id="directory-results" class="directory-results">
+            <p>Завантажуємо дані...</p>
+        </section>
+
+        <div class="directory-disclaimer">
+            Інформація може змінюватися. Перед відвідуванням установи
+            рекомендуємо уточнити актуальний графік роботи.
+        </div>
+
+    </main>
+</div>
+
+<script src="js/directory.js"></script>
+</body>
+</html>

@@ -21,7 +21,7 @@
         </div>
     </div>
 
-    <a href="#" class="login-button">👤 Вхід <span>⌄</span></a>
+    <a href="directory.html" class="login-button">👤 Вхід <span>⌄</span></a>
 </header>
 
 <div class="workspace">
@@ -30,12 +30,12 @@
         <nav class="side-menu">
             <a href="#" class="active">⌂ <span>Головна</span></a>
             <a href="#map-section">📍 <span>Карта</span></a>
-            <a href="#">▤ <span>Заявки</span></a>
+            <a href="requests.html">▤ <span>Заявки</span></a>
             <a href="#news-section">📢 <span>Новини</span></a>
-            <a href="#">▣ <span>Довідник</span></a>
-            <a href="#">▥ <span>Статистика</span></a>
-            <a href="#">♡ <span>Про проєкт</span></a>
-            <a href="#">☎ <span>Контакти</span></a>
+            <a href="directory.html">▣ <span>Довідник</span></a>
+            <a href="stats.html">▥ <span>Статистика</span></a>
+            <a href="about.html">♡ <span>Про проєкт</span></a>
+            <a href="contacts.html">☎ <span>Контакти</span></a>
         </nav>
     </aside>
 
@@ -49,6 +49,37 @@
                     ➜ Як отримати допомогу
                 </a>
             </div>
+        </section>
+
+        <section class="stats-section">
+            <div class="stats-heading">
+                <h2>📊 Наші результати допомоги</h2>
+                <p>Реальні дані з бази звернень</p>
+            </div>
+
+            <div class="stats-grid">
+                <article class="stat-card stat-total">
+                    <span class="stat-icon">📨</span>
+                    <div class="stat-number" id="stat-total">—</div>
+                    <div class="stat-label">Усього звернень</div>
+                </article>
+
+                <article class="stat-card stat-pending">
+                    <span class="stat-icon">🤝</span>
+                    <div class="stat-number" id="stat-pending">—</div>
+                    <div class="stat-label">Очікують допомоги</div>
+                </article>
+
+                <article class="stat-card stat-done">
+                    <span class="stat-icon">💙</span>
+                    <div class="stat-number" id="stat-done">—</div>
+                    <div class="stat-label">Допомогу надано</div>
+                </article>
+            </div>
+
+            <p class="stats-status" id="stats-status">
+                Завантаження статистики...
+            </p>
         </section>
 
         <section class="map-card" id="map-section">
@@ -108,12 +139,14 @@
                 <h2>Ваші можливості</h2>
 
                 <ul>
-                    <li>✓ Повідомити про проблему</li>
-                    <li>✓ Перевірити статус заявки</li>
-                    <li>✓ Знайти найближчі пункти допомоги</li>
+                    <li><a href="requests.html">Повідомити про проблему та подати заявку</a></li>
+                    <li><a href="#map-section">Знайти допомогу поруч на карті</a></li>
+                    <li><a href="directory.html">Переглянути довідник: вода, аптеки, обігрів</a></li>
+                    <li><a href="https://t.me/dobroporuchkyiv" target="_blank" rel="noopener">Отримувати важливі новини</a></li>
+                    <li><a href="https://t.me/DobroPoruchKyivBot" target="_blank" rel="noopener">Запропонувати допомогу</a></li>
                 </ul>
 
-                <a href="#" class="request-button">➤ Подати заявку</a>
+                <a href="requests.html" class="request-button">➤ Подати заявку</a>
             </section>
 
         </div>
@@ -139,6 +172,7 @@
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="js/main.js"></script>
+<script src="js/stats.js"></script>
 <script src="js/news.js"></script>
 
 </body>
