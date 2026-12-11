@@ -150,7 +150,19 @@
 
         <footer class="page-footer">
             ДОБРО ПОРУЧ — КИЇВ · Разом ми сильніші!
-        </footer>
+        <div class="tg-links" data-tg-links>
+  <p class="tg-links__title">Ми в Telegram</p>
+  <a class="tg-links__btn" href="https://t.me/dobroporuchkyiv" target="_blank" rel="noopener">📢 Канал: новини та поради</a>
+  <a class="tg-links__btn" href="https://t.me/DobroPoruchKyivBot" target="_blank" rel="noopener">🤖 Бот: звернутися по допомогу</a>
+</div>
+<style>
+.tg-links{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0}
+.tg-links__title{width:100%;margin:0;font-weight:600}
+.tg-links__btn{display:inline-block;padding:10px 16px;border-radius:10px;background:#229ED9;color:#fff;text-decoration:none;font-weight:600}
+.tg-links__btn:hover{background:#1b86b8}
+@media(max-width:600px){.tg-links__btn{width:100%;text-align:center;box-sizing:border-box}}
+</style>
+</footer>
 
     </main>
 </div>
