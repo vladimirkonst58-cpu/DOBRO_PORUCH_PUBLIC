@@ -1,0 +1,145 @@
+.animals-page {
+    padding-bottom: 35px;
+}
+
+.animals-heading {
+    text-align: center;
+    padding: 28px 15px 20px;
+}
+
+.animals-heading > span {
+    font-size: 38px;
+}
+
+.animals-heading h2 {
+    color: #173d70;
+    font-size: 27px;
+    margin: 10px 0;
+}
+
+.animals-heading p {
+    color: #d49b24;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.animals-hero {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    min-height: 260px;
+    background: #dceaf5;
+}
+
+.animals-hero img {
+    display: block;
+    width: 100%;
+    max-height: 390px;
+    object-fit: cover;
+}
+
+.animals-hero-text {
+    padding: 18px;
+    text-align: center;
+    background: #173d70;
+    color: white;
+}
+
+.animals-hero-text h2 {
+    font-size: 23px;
+}
+
+.animals-hero-text p {
+    margin-top: 8px;
+}
+
+.animals-intro {
+    padding: 24px 12px;
+    line-height: 1.7;
+    font-size: 16px;
+    text-align: center;
+}
+
+.animal-section {
+    background: #fff;
+    border-radius: 16px;
+    padding: 24px;
+    margin: 18px 0;
+    border-left: 5px solid #2695d2;
+    box-shadow: 0 3px 14px rgba(20, 50, 90, 0.09);
+    scroll-margin-top: 20px;
+}
+
+.animal-section:nth-of-type(even) {
+    border-left-color: #52a875;
+}
+
+.animal-icon {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.animal-section h3 {
+    color: #173d70;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.animal-section p {
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.animal-section a,
+.animals-contact a {
+    display: inline-block;
+    padding: 12px 19px;
+    border-radius: 10px;
+    background: #238bc5;
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.animal-section a:hover,
+.animals-contact a:hover {
+    background: #176b9b;
+}
+
+.animals-contact {
+    text-align: center;
+    background: #eaf3fc;
+    border-radius: 18px;
+    padding: 28px 20px;
+    margin-top: 30px;
+}
+
+.animals-contact h2 {
+    color: #173d70;
+    margin-bottom: 15px;
+}
+
+.animals-contact p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+    .animals-heading h2 {
+        font-size: 21px;
+    }
+
+    .animals-hero-text h2 {
+        font-size: 19px;
+    }
+
+    .animal-section {
+        padding: 19px;
+    }
+
+    .animal-section a,
+    .animals-contact a {
+        display: block;
+        text-align: center;
+    }
+}

@@ -332,52 +332,94 @@ a {
     background: #4e42b0;
 }
 
-/* ЖЕНСКОЕ ПРОСТРАНСТВО */
+/* ДОПОМОГА ТВАРИНАМ */
 
-.women-card {
+.animals-card {
+    background: linear-gradient(120deg, #f0f8f0, #fbfdf8);
+    border: 1px solid #d8e9d5;
+    border-radius: 16px;
+    padding: 24px 26px;
+    margin-top: 22px;
+    box-shadow: 0 3px 14px rgba(45, 90, 55, 0.07);
+    color: #344b38;
+    line-height: 1.6;
+}
+
+.animals-heading {
     display: flex;
     align-items: center;
-    gap: 18px;
-    background: linear-gradient(110deg, #f0eaff, #faf7ff);
-    border: 1px solid #e4dafa;
-    border-radius: 14px;
-    padding: 21px 25px;
-    margin-top: 22px;
-    box-shadow: 0 3px 14px rgba(70, 48, 110, 0.06);
+    gap: 12px;
+    margin-bottom: 14px;
 }
 
-.women-icon {
-    font-size: 38px;
+.animals-icon {
+    font-size: 34px;
+    flex-shrink: 0;
 }
 
-.women-info {
-    flex: 1;
+.animals-heading h2 {
+    color: #28643a;
+    font-size: 21px;
+    margin: 0;
 }
 
-.women-info h2 {
-    color: #51418e;
-    font-size: 20px;
-    margin-bottom: 6px;
+.animals-intro {
+    margin: 0 0 16px;
 }
 
-.women-info p {
-    color: #766b91;
-    font-size: 14px;
+.animals-subtitle {
+    font-weight: 700;
+    margin: 0 0 8px;
 }
 
-.premium-label {
-    background: #6955c5;
-    color: white;
-    padding: 9px 17px;
-    border-radius: 22px;
-    font-size: 12px;
-    font-weight: bold;
-    white-space: nowrap;
+.animals-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 18px;
 }
 
-.women-arrow {
-    color: #6955c5;
-    font-size: 27px;
+.animals-list li {
+    margin: 9px 0;
+}
+
+.animals-question {
+    font-weight: 700;
+    margin: 18px 0 6px;
+}
+
+.animals-bot {
+    margin: 0 0 14px;
+}
+
+.animals-bot a {
+    display: inline-block;
+    color: #fff;
+    background: #229ED9;
+    padding: 8px 14px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.animals-bot a:hover {
+    background: #1b86b8;
+}
+
+.animals-help {
+    margin: 14px 0;
+}
+
+.animals-ending {
+    font-weight: 600;
+    margin: 14px 0;
+}
+
+.animals-tags {
+    color: #54815b;
+    font-size: 13px;
+    margin: 16px 0 0;
+    overflow-wrap: anywhere;
 }
 
 /* АДАПТАЦИЯ ДЛЯ ТЕЛЕФОНОВ И ПЛАНШЕТОВ */
@@ -465,26 +507,29 @@ a {
         font-size: 11px;
     }
 
-    .women-card {
-        padding: 15px;
-        gap: 10px;
+    .animals-card {
+        padding: 17px 15px;
     }
 
-    .women-icon {
+    .animals-heading {
+        align-items: flex-start;
+        gap: 9px;
+    }
+
+    .animals-icon {
         font-size: 28px;
     }
 
-    .women-info h2 {
+    .animals-heading h2 {
         font-size: 17px;
     }
 
-    .women-info p {
-        font-size: 12px;
+    .animals-list li {
+        margin: 11px 0;
     }
 
-    .premium-label {
-        font-size: 10px;
-        padding: 7px 10px;
+    .animals-bot a {
+        margin-top: 6px;
     }
 }
 
@@ -1820,4 +1865,29 @@ a {
 .opportunities-card li a:hover {
     color: #6256c8;
     text-decoration: underline;
+}
+
+
+/* Кнопка перехода к помощи животным */
+.animals-page-link {
+    margin: 24px 0;
+    text-align: center;
+}
+.animals-page-link a {
+    display: inline-block;
+    padding: 15px 24px;
+    border-radius: 12px;
+    background: #229ED9;
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    text-align: center;
+}
+.animals-page-link a:hover {
+    background: #167db0;
+}
+@media (max-width: 600px) {
+    .animals-page-link a {
+        display: block;
+    }
 }
