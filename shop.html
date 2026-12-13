@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Зоомагазин ДОБРО ПОРУЧ — товари для домашніх улюбленців.">
+    <title>Зоомагазин — ДОБРО ПОРУЧ — КИЇВ</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/shop.css">
+    <script src="js/shop.js" defer></script>
+</head>
+<body>
+
+<header class="topbar">
+    <div class="brand">
+        <div class="brand-logo">💙💛</div>
+        <div>
+            <h1>ДОБРО ПОРУЧ — КИЇВ</h1>
+            <p>Допомога. Інформація. Підтримка.</p>
+        </div>
+    </div>
+    <a href="index.html" class="login-button">⌂ Головна платформа</a>
+</header>
+
+<div class="workspace">
+    <aside class="sidebar">
+        <nav class="side-menu">
+            <a href="index.html">⌂ <span>Головна платформа</span></a>
+            <a href="animals.html">🐾 <span>Допомога тваринам</span></a>
+            <a href="#catalog" class="active">🛍 <span>Зоомагазин</span></a>
+            <a href="#catalog" data-filter-link="dogs">🐶 <span>Для собак</span></a>
+            <a href="#catalog" data-filter-link="cats">🐱 <span>Для котів</span></a>
+            <a href="#catalog" data-filter-link="food">🥣 <span>Корми</span></a>
+            <a href="#catalog" data-filter-link="toys">🧸 <span>Іграшки</span></a>
+            <a href="#offers">🎁 <span>Пропозиції</span></a>
+            <a href="#" id="sidebar-cart">🛒 <span>Моя корзина</span><b class="side-cart-count">0</b></a>
+            <a href="https://t.me/DobroPoruchKyivBot" target="_blank" rel="noopener">🤖 <span>Telegram-бот</span></a>
+            <a href="https://t.me/dobroporuchkyiv" target="_blank" rel="noopener">📢 <span>Наш канал</span></a>
+        </nav>
+    </aside>
+
+    <main class="main-content shop-page">
+
+        <div class="shop-topline">
+            <div>
+                <span class="shop-eyebrow">ТУРБОТА ПОЧИНАЄТЬСЯ З ДОБРА</span>
+                <h2>Зоомагазин ДОБРО ПОРУЧ</h2>
+            </div>
+            <div class="shop-top-actions">
+                <button class="icon-action" id="favorites-button" type="button" aria-label="Обране">
+                    ♡ <span>Обране</span> <b id="favorites-count">0</b>
+                </button>
+                <button class="icon-action cart-action" id="cart-button" type="button">
+                    🛒 <span>Корзина</span> <b id="cart-count">0</b>
+                </button>
+            </div>
+        </div>
+
+        <section class="shop-hero">
+            <div class="shop-hero-content">
+                <span class="hero-label">🐾 МАГАЗИН ДЛЯ ТИХ, КОГО ЛЮБИМО</span>
+                <h1>Щасливі хвостики<br>починаються з турботи!</h1>
+                <p>Все необхідне для собак і котів — в одному місці.</p>
+                <a href="#catalog" class="shop-primary-button">Перейти до каталогу <span>→</span></a>
+            </div>
+            <div class="shop-hero-art" aria-hidden="true">
+                <div class="hero-paw paw-one">🐾</div>
+                <div class="hero-pets">🐶 🐱</div>
+                <div class="hero-bubble">❤️</div>
+            </div>
+            <div class="hero-bottom-note">ДОБРО ПОРУЧ — ДОБРО ДЛЯ КОЖНОГО</div>
+        </section>
+
+        <section class="shop-benefits" aria-label="Переваги магазину">
+            <div><span>🚚</span><strong>Зручна доставка</strong><small>Умови уточнюються</small></div>
+            <div><span>💚</span><strong>Турбота про тварин</strong><small>Добра справа поруч</small></div>
+            <div><span>🔒</span><strong>Безпечні покупки</strong><small>Захист ваших даних</small></div>
+            <div><span>💬</span><strong>Підтримка</strong><small>Через Telegram-бот</small></div>
+        </section>
+
+        <section class="shop-section" id="categories">
+            <div class="section-heading">
+                <div>
+                    <span class="shop-eyebrow">ЗНАЙДІТЬ ПОТРІБНЕ</span>
+                    <h2>Категорії товарів</h2>
+                </div>
+                <a href="#catalog" class="text-link">Усі товари →</a>
+            </div>
+            <div class="category-grid">
+                <button class="category-card" data-category="dogs"><span>🐶</span><strong>Для собак</strong><small>Догляд, прогулянки, ігри</small></button>
+                <button class="category-card" data-category="cats"><span>🐱</span><strong>Для котів</strong><small>Затишок і щоденна турбота</small></button>
+                <button class="category-card" data-category="food"><span>🥣</span><strong>Корми</strong><small>Щоденне харчування</small></button>
+                <button class="category-card" data-category="toys"><span>🧸</span><strong>Іграшки</strong><small>Для веселих хвилин</small></button>
+                <button class="category-card" data-category="care"><span>🧴</span><strong>Гігієна та догляд</strong><small>Чистота і комфорт</small></button>
+                <button class="category-card" data-category="home"><span>🛏️</span><strong>Дім і відпочинок</strong><small>Лежанки та аксесуари</small></button>
+            </div>
+        </section>
+
+        <section class="shop-section catalog-section" id="catalog">
+            <div class="section-heading catalog-heading">
+                <div>
+                    <span class="shop-eyebrow">ОБИРАЙТЕ З ЛЮБОВ'Ю</span>
+                    <h2>Каталог товарів</h2>
+                    <p>Знайдіть усе необхідне для свого улюбленця.</p>
+                </div>
+            </div>
+
+            <div class="catalog-controls">
+                <label class="shop-search">
+                    <span>🔍</span>
+                    <input type="search" id="product-search" placeholder="Знайти товар..." aria-label="Пошук товарів">
+                </label>
+                <select id="sort-products" aria-label="Сортування товарів">
+                    <option value="popular">Спочатку популярні</option>
+                    <option value="price-low">Від дешевих до дорогих</option>
+                    <option value="price-high">Від дорогих до дешевих</option>
+                    <option value="name">За назвою</option>
+                </select>
+            </div>
+
+            <div class="filter-row" id="filter-row">
+                <button class="filter-chip active" data-category="all">Усі товари</button>
+                <button class="filter-chip" data-category="dogs">Для собак</button>
+                <button class="filter-chip" data-category="cats">Для котів</button>
+                <button class="filter-chip" data-category="food">Корми</button>
+                <button class="filter-chip" data-category="toys">Іграшки</button>
+                <button class="filter-chip" data-category="care">Догляд</button>
+                <button class="filter-chip" data-category="home">Для дому</button>
+            </div>
+
+            <div class="catalog-status" id="catalog-status" aria-live="polite"></div>
+            <div class="product-grid" id="product-grid"></div>
+            <div class="empty-state" id="empty-state" hidden>
+                <span>🔎</span>
+                <h3>Товарів не знайдено</h3>
+                <p>Спробуйте змінити пошуковий запит або категорію.</p>
+                <button type="button" id="reset-filters">Показати всі товари</button>
+            </div>
+        </section>
+
+        <section class="shop-offer" id="offers">
+            <div>
+                <span class="shop-eyebrow">ДОБРО ПОРУЧ</span>
+                <h2>Покупки з турботою про тих, хто потребує допомоги</h2>
+                <p>Окремий напрямок нашого проєкту — підтримка тварин, притулків і волонтерів.</p>
+                <a href="animals.html" class="shop-light-button">Допомогти тваринам →</a>
+            </div>
+            <div class="offer-illustration">🐕‍🦺<br>🐈</div>
+        </section>
+
+        <section class="shop-community">
+            <div>
+                <span class="shop-eyebrow">МИ ЗАВЖДИ ПОРУЧ</span>
+                <h2>Залишаймося на зв'язку</h2>
+                <p>Переходьте до наших Telegram-ресурсів, щоб отримувати новини та звертатися по допомогу.</p>
+            </div>
+            <div class="community-buttons">
+                <a href="https://t.me/DobroPoruchKyivBot" target="_blank" rel="noopener">🤖 Відкрити бота</a>
+                <a href="https://t.me/dobroporuchkyiv" target="_blank" rel="noopener">📢 Наш канал</a>
+                <a href="index.html">🏠 Головний сайт</a>
+            </div>
+        </section>
+
+        <footer class="shop-footer">
+            <strong>🐾 ДОБРО ПОРУЧ — КИЇВ</strong>
+            <span>Допомога людям. Турбота про тварин. Добро поруч.</span>
+            <div>
+                <a href="index.html">Головна платформа</a>
+                <a href="animals.html">Допомога тваринам</a>
+                <a href="https://t.me/DobroPoruchKyivBot" target="_blank" rel="noopener">Telegram-бот</a>
+                <a href="https://t.me/dobroporuchkyiv" target="_blank" rel="noopener">Telegram-канал</a>
+            </div>
+            <small>Демонстраційна версія магазину. Каталог і ціни потребують наповнення та підтвердження.</small>
+        </footer>
+    </main>
+</div>
+
+<div class="shop-overlay" id="shop-overlay"></div>
+<aside class="cart-drawer" id="cart-drawer" aria-label="Кошик" aria-hidden="true">
+    <div class="drawer-header">
+        <div><span class="shop-eyebrow">ВАШІ ПОКУПКИ</span><h2>🛒 Корзина</h2></div>
+        <button type="button" id="close-cart" class="drawer-close" aria-label="Закрити">×</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-empty" id="cart-empty"><span>🛍️</span><h3>Корзина поки порожня</h3><p>Додайте товари, які сподобалися.</p></div>
+    <div class="cart-summary">
+        <div><span>Разом:</span><strong id="cart-total">0 ₴</strong></div>
+        <button type="button" id="checkout-button" class="shop-primary-button" disabled>Оформити замовлення →</button>
+        <small>Оформлення замовлення буде підключено на наступному етапі.</small>
+    </div>
+</aside>
+
+<div class="shop-toast" id="shop-toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
